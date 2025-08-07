@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+        <input type="text" placeholder="Search" class="search">
+        <select class="select">
+            <option value="all">ALL</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+    </div>
+    <button class="btnAdd">+ ADD USER</button>
+    <dialog class="addDialog">
+      <form class="formAdd">
+        <input type="text" name="title" placeholder="Text..." />
+        <button type="submit">Create</button>
+        <button class="cancelAdd" type="button">Cancel</button>
+      </form>
+    </dialog>
+    <dialog class="editeDialog">
+      <form class="formEdite">
+        <input type="text" name="title" placeholder="Text..." />
+        <button type="submit">Create</button>
+        <button class="cancelEdite" type="button">Cancel</button>
+      </form>
+    </dialog>
+    <div class="box"></div>
+    <script src="main.js"></script>
+  </body>
+</html>
